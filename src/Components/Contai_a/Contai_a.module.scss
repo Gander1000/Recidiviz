@@ -1,0 +1,53 @@
+.Contai_a{
+    padding: 8vw;
+    background-color: #001414;
+    display: flex;
+    justify-content: space-between;    
+}
+
+.Container_a{
+    display: flex;
+    gap: 8vw;
+}
+
+.bloc_a{
+    display: flex;
+    flex-direction: column;
+    gap: 17px;
+
+    p{
+        color: #7D9798;
+    }
+
+    hr{
+        border: none;
+        border: solid 1px #25B895;
+        width: 1vw;
+    }
+
+    a{
+        text-decoration: none;
+        color: #EDECEB;
+    }
+}
+
+.bloc_b{
+    display: flex;
+    flex-direction: column;
+    gap: 17px;
+
+    p{
+        color: #7D9798;
+    }
+
+    hr{
+        border: none;
+        border: solid 1px #25B895;
+        width: 1vw;
+    }
+
+    a{
+        text-decoration: none;
+        color: #EDECEB;
+    }
+}

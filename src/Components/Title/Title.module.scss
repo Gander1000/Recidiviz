@@ -1,0 +1,44 @@
+.Title{
+    padding: 8vw;
+    background-color: #F7F8F8;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.contai_title{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+
+    h1{
+        font-size: 26px;
+        color: #003331;
+        font-weight: 400;
+        line-height: 22px;
+    }
+
+    span{
+        color: #355362CC;
+        font-size: 18px;
+        line-height: 24px;
+    }
+
+    button{
+        width: 100%;
+        max-width: 160px;
+        padding: 15px 20px;
+        border: none;
+        border: solid 2px #35536233;
+        background-color: #F7F8F8;
+        border-radius: 30px;
+        margin-top: 20px;
+    }
+}
+
+.contai_image{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+}

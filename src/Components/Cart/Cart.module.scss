@@ -1,0 +1,61 @@
+.Cart{
+    padding: 10vw 20vw;
+    display: flex;
+    flex-direction: column;
+    gap: 5vw;
+}
+
+.logo{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    h1{
+        font-size: 35px;
+        color: #003331;
+        font-weight: 400;
+        text-align: center;
+        letter-spacing: 1.2px;
+    }
+}
+
+.contai_cart{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    hr{
+        border: none;
+        border: solid 1px #35536233;
+        width: 10vw;
+        margin-bottom: 4vw;
+    }
+}
+
+.car{
+    display: flex;
+    flex-direction: column;
+    padding: 10px;
+    gap: 30px;
+    align-items: center;
+
+    h1{
+        width: 50px;
+        height: 50px;
+        background-color: #014C48;
+        border-radius: 30px;
+        text-align: center;
+        color: white;
+        font-size: 20px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+    }
+
+    span{
+        color: #355362CC;
+        text-align: center;
+        font-size: 18px;
+        line-height: 24px;
+    }
+}

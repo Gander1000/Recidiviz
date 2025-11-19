@@ -1,0 +1,21 @@
+.Foter_a{
+    padding: 20px 8vw;
+    padding-bottom: 3vw;
+    display: flex;
+    justify-content: space-between;
+    background-color: #000F0F;
+}
+
+.contai_p{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    
+    p{
+        color: #E5ECEC;
+        font-size: 10px;
+        line-height: 10px;
+        display: flex;
+        gap: 10px;
+    }
+}

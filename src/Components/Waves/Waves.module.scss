@@ -1,0 +1,30 @@
+.Waves{
+    display: flex;
+    background-color: #001414;
+}
+
+.container{
+    display: flex;
+    align-items: center;
+}
+
+.title{
+    padding: 6vw 15vw;
+    background-color: #001414;
+    color: white;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+
+    h1{
+        font-size: 30px;
+        font-weight: 100;
+    }
+
+    span{
+        font-size: 15px;
+        line-height: 1.6;
+        color: #FFFFFF;
+        font-weight: 400;
+    }
+}

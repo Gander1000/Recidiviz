@@ -1,0 +1,38 @@
+.Foter{
+    padding: 8vw;
+    background-color: #001F1F;
+    display: flex;
+    justify-content: space-between;
+}
+
+.contai_title{
+    display: flex;
+    flex-direction: column;
+    gap: 40px;
+
+    h1{
+        font-size: 40px;
+        font-weight: 300;
+        color: #FAFAFA;
+        letter-spacing: 1px;
+    }
+
+    span{
+        font-size: 17px;
+        font-weight: 100;
+        color: #FAFAFA;
+        line-height: 1.5;
+    }
+
+    button{
+        background-color: #00665F;
+        width: 8vw;
+        padding: 15px 20px;
+        border: none;
+        color: #FFFFFF;
+        font-size: 14px;
+        font-weight: 300;
+        border-radius: 30px;
+
+    }
+}

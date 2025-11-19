@@ -1,0 +1,39 @@
+.Meseng {
+  display: flex;
+  padding: 2vw 8vw;
+  padding-bottom: 3vw;
+}
+
+.container{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 100%;
+}
+
+.contai_meseng{
+    display: flex;
+    align-items: center;
+}
+
+.cart{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+
+    hr{
+        border: none;
+        border:  solid 1px #3553624D;
+        width: 11vw;
+    }
+}
+
+.mes{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+
+    p{
+        color: #355362CC;
+    }
+}

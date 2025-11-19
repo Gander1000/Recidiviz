@@ -1,0 +1,64 @@
+.Press{
+    padding: 8vw;
+    display: flex;
+    flex-direction: column;
+    gap: 40px;
+}
+
+.top_title{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    
+    h1{
+        font-size: 30px;
+        font-weight: 100;
+        color: #003331;
+        letter-spacing: 1.2px;
+    }
+
+    button{
+        padding: 1vw 2vw;
+        border: none;
+        border: solid 1px #35536233;
+        background-color: white;
+        border-radius: 30px;
+    }
+}
+
+.contai_pre{
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 40px;
+}
+
+.pres{
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    margin-bottom: 5vw;
+
+    hr{
+        border: none;
+        border: solid 1px #3553624D;
+    }
+
+    span{
+        color: #00413E;
+        font-size: 19px;
+
+    }
+}
+
+.logo{
+    display: flex;
+    gap: 20px;
+    align-items: center;
+
+    h6{
+        font-size: 14px;
+        font-weight: 100;
+        color: #35536299;
+    }
+}
+

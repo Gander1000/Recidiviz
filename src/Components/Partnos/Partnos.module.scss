@@ -1,0 +1,27 @@
+.Partnos{
+    display: flex;
+    padding: 1vw 5vw;
+}
+
+.container{
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    width: 100%;
+
+    p{
+        color: #35536299;
+        font-size: 13px;
+    }
+}
+
+.Partnos_con{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 100%;
+}
+
+.p{
+    white-space: nowrap;
+}
