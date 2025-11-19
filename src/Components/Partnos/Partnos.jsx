@@ -1,5 +1,5 @@
 import scss from "./Partnos.module.scss";
-import part from "../../assets/part.svg";
+import part from "../../assets/Part.svg";
 
 function Partnos() {
   const image = [
